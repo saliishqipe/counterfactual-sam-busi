@@ -1,0 +1,8 @@
+operator_fragility,characteristic,question,rho,p,n
+change_lesion_size_fragility,irregularity,Does irregular lesion shape explain lesion-shrinkage fragility?,0.7479270066919759,3.596233129046185e-15,78
+change_lesion_size_fragility,lesion_area_fraction,Does lesion size explain lesion-shrinkage fragility?,0.5789970079205016,2.8075355832158763e-08,78
+increase_contrast_fragility,lesion_contrast,Does low lesion-background contrast explain contrast-operator fragility?,-0.1330059832919424,0.24569150074887128,78
+prompt_shift_fragility,irregularity,Are REGULAR lesions the ones sensitive to prompt placement (mirror image of the lesion-size/irregularity link)?,-0.11956070077290831,0.29712018377835747,78
+smooth_boundary_fragility,boundary_sharpness,Do fuzzy boundaries explain boundary-smoothing fragility?,0.10224876767187809,0.37303926714920616,78
+remove_shadow_fragility,shadow_index,Does posterior-region contrast explain shadow-removal fragility?,0.0969328215208946,0.39852610904242225,78
+reduce_speckle_noise_fragility,noise_level,Does background noise explain speckle-reduction fragility?,-0.016718113177667762,0.884492432772447,78
